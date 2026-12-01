@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-01",
+ "news": {
+  "text": "Бренд Cursor исчезает: редактор станет десктопным приложением Grok Build. Командам с Cursor в Slack и GitHub нужно перейти на Build с 7 декабря.\n\nЦены и судьба личных аккаунтов пока не раскрыты.\n\n#Cursor #ИИ",
+  "url": "https://listai.pro/proekt/cursor/",
+  "image": "images/2026-12-01.jpg",
+  "source": "draft.json (the-decoder.com, 30.11.2026)"
+ },
+ "tool": {
+  "text": "Kling 4.0 выдаёт клип до 30 секунд за одну генерацию, у версии 3.0 потолок 15. Но бесплатный тариф не даёт ни 1080p, ни коммерческого использования.\n\n#Kling #видео",
+  "url": "https://listai.pro/proekt/kling/",
+  "image": "images/x/2026-12-01-tool.jpg",
+  "source": "https://listai.pro/proekt/kling/"
+ }
+}
