@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-03",
+ "news": {
+  "text": "Clipstral от Mistral ищет по картинкам, видео и тексту одной моделью. В ней 1,24 млрд параметров, хватит одной H100. Веса открыты под Apache 2.0. Русский отдельно не проверяли, учтите это.\n\n#Mistral #нейросети",
+  "url": "https://listai.pro/katalog/",
+  "image": "images/2026-12-03.jpg",
+  "source": "draft.json"
+ },
+ "tool": {
+  "text": "Лишнего прохожего с кадра можно убрать бесплатно: Clipdrop даёт 20 очисток Cleanup в сутки. Лучше всего работает на ровном фоне, на плитке остаются швы.\n\n#Clipdrop #ИИ",
+  "url": "https://listai.pro/ai-redaktory-v-fotografii-kak-prevratit-foto-v-tsifrovye-shedevry",
+  "image": "images/x/2026-12-03-tool.jpg",
+  "source": "блог: ai-redaktory-v-fotografii-kak-prevratit-foto-v-tsifrovye-shedevry"
+ }
+}
