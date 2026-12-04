@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-04",
+ "news": {
+  "text": "Gemini 4 Live начинает отвечать за 0,39 секунды, это втрое быстрее прошлой версии. Ещё модель сама заговаривает, если в камере что-то изменилось. Цена и поддержка русского пока не названы.\n\n#Gemini #ИИ",
+  "url": "https://listai.pro/proekt/gemini/",
+  "image": "images/2026-12-04.jpg",
+  "source": "draft.json"
+ },
+ "tool": {
+  "text": "Перед выступлением попросите ChatGPT угадать вопросы аудитории. Из ответов выйдут запасные слайды и готовые реплики для Q&A. Это один из десяти способов из нашей подборки.\n\n#ChatGPT #нейросети",
+  "url": "https://listai.pro/10-sposobov-ispolzovaniya-chatgpt-dlya-sozdaniya-prezentaczij-powerpoint",
+  "image": "images/x/2026-12-04-tool.jpg",
+  "source": "блог: 10-sposobov-ispolzovaniya-chatgpt-dlya-sozdaniya-prezentaczij-powerpoint"
+ }
+}
