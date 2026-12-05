@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-05",
+ "news": {
+  "text": "FLUX 3.1 Image правит картинку в 1 мегапиксель примерно за 3 секунды. Быстрый режим стоит 1,5 цента, качественный 3 цента. Попробовать можно бесплатно в Image Studio.\n\n#FLUX #нейросети",
+  "url": "https://listai.pro/proekt/flux/",
+  "image": "images/2026-12-05.jpg",
+  "source": "draft.json, the-decoder.com 4 дек 2026"
+ },
+ "tool": {
+  "text": "Китайские школы проверяют домашку с ИИ, но это только первичная проверка. Оценку учитель может поправить или отклонить. Лучше всего алгоритм справляется с формализованными заданиями.\n\n#ИИ #образование",
+  "url": "https://listai.pro/ii-v-shkolah-kitaya-otsenka-domashki-za-5-minut-realnost-ili-mif",
+  "image": "images/x/2026-12-05-tool.jpg",
+  "source": "статья блога listai.pro"
+ }
+}
