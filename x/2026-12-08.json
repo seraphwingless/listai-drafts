@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-08",
+ "news": {
+  "text": "У Cohere две модели распознавания речи: Transcribe 2 на 2 млрд параметров и Nano на 450 млн, которую можно запускать на обычных устройствах. Поддержка русского пока не подтверждена.\n\n#Cohere #нейросети",
+  "url": "https://listai.pro/katalog/",
+  "image": "images/2026-12-08.jpg",
+  "source": "draft.json: Cohere Transcribe 2"
+ },
+ "tool": {
+  "text": "В Loudly можно перегенерировать одну часть трека, не трогая остальное. Но выпускать такие треки на стриминги можно только через дистрибуцию самого сервиса, DistroKid и аналоги запрещены.\n\n#Loudly #нейросети",
+  "url": "https://listai.pro/proekt/loudly/",
+  "image": "images/x/2026-12-08-tool.jpg",
+  "source": "https://listai.pro/proekt/loudly"
+ }
+}
