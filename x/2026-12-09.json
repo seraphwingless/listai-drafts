@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-09",
+ "news": {
+  "text": "Баннер больше не приходится генерировать заново ради одной правки. Nano Banana 3 разбирает картинку на фон, объекты и текст, а через API отдаёт слоистый SVG с редактируемым текстом. Цена от $0,034 за 1K-картинку.\n\n#NanoBanana #нейросети",
+  "url": "https://listai.pro/proekt/nano-banana/",
+  "image": "images/2026-12-09.jpg",
+  "source": "draft.json 2026-12-09 (Nano Banana 3)"
+ },
+ "tool": {
+  "text": "Papercup дублирует видео на другие языки с помощью ИИ. Один ролик можно выпустить сразу для нескольких аудиторий, не нанимая дикторов под каждый язык.\n\n#Papercup #видео",
+  "url": "https://listai.pro/proekt/papercup",
+  "image": "images/x/2026-12-09-tool.jpg",
+  "source": "https://listai.pro/proekt/papercup (каталог)"
+ }
+}
