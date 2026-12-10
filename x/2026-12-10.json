@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-10",
+ "news": {
+  "text": "Агент Gemini сам выбирает модель под задачу. Сначала Gemini, а Claude подключается, если админ разрешит. Модели OpenAI в пробном режиме обещают с 14 декабря.\n\n#Gemini #ИИ",
+  "url": "https://listai.pro/katalog/",
+  "image": "images/2026-12-10.jpg",
+  "source": "draft.json: бизнес-агент Gemini и Minis, 9 декабря 2026"
+ },
+ "tool": {
+  "text": "Mubert собирает бесконечный музыкальный поток прямо в реальном времени. Жанр, настроение или задачу вроде тренировки задаёте сами. Удобно для фона в видео и стримах.\n\n#Mubert #нейросети",
+  "url": "https://listai.pro/proekt/mubert",
+  "image": "images/x/2026-12-10-tool.jpg",
+  "source": "https://listai.pro/proekt/mubert (каталог)"
+ }
+}
