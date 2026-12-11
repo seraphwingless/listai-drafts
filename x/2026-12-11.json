@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-11",
+ "news": {
+  "text": "Nano Banana 3 меняет выбранный объект и не трогает остальную сцену. Плоскую картинку она разбивает на слои: фон, объекты, текст. Есть прозрачный фон для стикеров и иконок.\n\n#NanoBanana #нейросети",
+  "url": "https://listai.pro/proekt/nano-banana/",
+  "image": "images/2026-12-11.jpg",
+  "source": "draft.json: Nano Banana 3 (Google, 8 декабря 2026)"
+ },
+ "tool": {
+  "text": "Нужно разово увеличить небольшую картинку без регистрации? Waifu2x растягивает в 1,6, 2 или 4 раза. Лимиты: файл до 5 МБ, исходник до 1500×1500 пикселей.\n\n#Waifu2x #нейросети",
+  "url": "https://listai.pro/luchshie-alternativnye-nejroseti-dlya-foto-v-2023",
+  "image": "images/x/2026-12-11-tool.jpg",
+  "source": "статья блога: нейросети для фото (Waifu2x)"
+ }
+}
