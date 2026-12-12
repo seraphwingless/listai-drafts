@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-12",
+ "news": {
+  "text": "Midjourney V9 стала моделью по умолчанию для всех. Рисует надписи и целые абзацы, апскейлер даёт 4K вместо 2K. Вернуться на V8.2 можно в любой момент.\n\n#Midjourney #нейросети",
+  "url": "https://listai.pro/proekt/midjourney/",
+  "image": "images/2026-12-12.jpg",
+  "source": "draft.json"
+ },
+ "tool": {
+  "text": "Оживить фото бесплатно можно без VPN. Алиса делает ролик до 4 секунд примерно за полминуты, но без звука. ГигаЧат даёт 5 секунд и сам добавляет речь и музыку.\n\n#ГигаЧат #нейросети",
+  "url": "https://listai.pro/ozhivit-foto-nejrosetyu",
+  "image": "images/x/2026-12-12-tool.jpg",
+  "source": "https://listai.pro/ozhivit-foto-nejrosetyu"
+ }
+}
