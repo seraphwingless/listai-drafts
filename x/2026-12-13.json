@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-13",
+ "news": {
+  "text": "Gemini Transcribe 1 берёт записи до 8 часов, ставит метки времени по словам и различает до 8 говорящих, но только в файлах короче 15 минут. Ошибка 2,2% по данным Artificial Analysis. Русский в анонсе не назван.\n\n#Gemini #нейросети",
+  "url": "https://listai.pro/proekt/gemini/",
+  "image": "images/2026-12-13.jpg",
+  "source": "draft.json: Gemini Transcribe, blog.google 10.12.2026"
+ },
+ "tool": {
+  "text": "Запрос «Напиши реферат про Петра Первого» даст общий текст с риском выдуманных дат и книг. Лучше попросить план из 5 разделов и вопросы к каждому, а писать самому.\n\n#нейросети #ИИ",
+  "url": "https://listai.pro/nejroset-dlya-ucheby-i-raboty",
+  "image": "images/x/2026-12-13-tool.jpg",
+  "source": "https://listai.pro/nejroset-dlya-ucheby-i-raboty"
+ }
+}
