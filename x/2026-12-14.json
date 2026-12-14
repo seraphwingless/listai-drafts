@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-14",
+ "news": {
+  "text": "Режим Persistent в Codex позволяет GPT-6.3 Astra часами работать над одной задачей. На открытых математических задачах 78,5% против 67,3% на максимальном уровне рассуждений. Цифры самой OpenAI, независимых тестов пока нет.\n\n#ChatGPT #нейросети",
+  "url": "https://listai.pro/proekt/chatgpt",
+  "image": "images/2026-12-14.jpg",
+  "source": "draft.json: GPT-6.3 Astra, 11.12.2026"
+ },
+ "tool": {
+  "text": "Бесплатные тарифы сильно разные: у Runway 125 единоразовых кредитов, у Suno 50 кредитов в день, у ElevenLabs 10 000. Видео съедает кредиты быстрее всего, поэтому считайте заранее.\n\n#Runway #нейросети",
+  "url": "https://listai.pro/top-5-kategorij-nejrosetej-v-2024-godu",
+  "image": "images/x/2026-12-14-tool.jpg",
+  "source": "https://listai.pro/top-5-kategorij-nejrosetej-v-2024-godu (данные сайтов сервисов на октябрь 2026)"
+ }
+}
