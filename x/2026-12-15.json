@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-15",
+ "news": {
+  "text": "Новая DeepSeek V4.1-Flash умеет управлять рабочим столом. В демо агент правил сцену в Blender и оформлял заказ на JD.com.\n\nВеса открыты под MIT, но локально запустить трудно: 763 млрд параметров.\n\n#DeepSeek #нейросети",
+  "url": "https://listai.pro/proekt/deepseek",
+  "image": "images/2026-12-15.jpg",
+  "source": "draft.json (VentureBeat, 14.12.2026)"
+ },
+ "tool": {
+  "text": "Gling убирает из видео паузы, лишние моменты и неудачные дубли. Блогеру остаётся собрать из оставшегося готовый ролик.\n\nУдобно для тех, кто снимает много и режет вручную.\n\n#Gling #видео",
+  "url": "https://listai.pro/proekt/gling",
+  "image": "images/x/2026-12-15-tool.jpg",
+  "source": "карточка каталога Gling"
+ }
+}
