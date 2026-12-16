@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-16",
+ "news": {
+  "text": "Lyria 4 правит трек по одному стему за запрос. Песня через API стоит $0,10 и каждая правка тоже $0,10, бесплатного тарифа нет.\n\nПоддержку русского у вокала Google не уточняет.\n\n#Lyria #нейросети",
+  "url": "https://listai.pro/proekt/gemini",
+  "image": "images/2026-12-16.jpg",
+  "source": "draft.json: Lyria 4"
+ },
+ "tool": {
+  "text": "Один промт с GitHub заставляет ChatGPT рассуждать долго и с сомнениями: внутри тега contemplator минимум 10 000 знаков, и только потом ответ. Вставьте его первым сообщением, вопрос задайте вторым.\n\n#ChatGPT #промты",
+  "url": "https://listai.pro/samyj-luchshij-promt-dlya-chat-gpt-na-russkom-v-2025",
+  "image": "images/x/2026-12-16-tool.jpg",
+  "source": "статья блога"
+ }
+}
