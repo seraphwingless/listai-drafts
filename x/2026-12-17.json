@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-17",
+ "news": {
+  "text": "Skydive в ChatGPT работает в 17 раз быстрее обычного голосового режима, до 300 кликов в минуту. Но пока только в десктопном приложении и для Pro: на тарифе за $100 около 5 часов в неделю.\n\n#ChatGPT #OpenAI",
+  "url": "https://listai.pro/proekt/chatgpt/",
+  "image": "images/2026-12-17.jpg",
+  "source": "draft.json: Skydive, TechCrunch 14.12.2026"
+ },
+ "tool": {
+  "text": "Выгруженная из Gamma презентация в PowerPoint иногда выглядит иначе: съезжают шрифты и картинки. Откройте файл до выступления. И помните, что на бесплатном плане кредиты не обновляются.\n\n#Gamma #презентации",
+  "url": "https://listai.pro/proekt/gamma-app",
+  "image": "images/x/2026-12-17-tool.jpg",
+  "source": "карточка https://listai.pro/proekt/gamma-app"
+ }
+}
