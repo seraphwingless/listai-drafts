@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-24",
+ "kind": "tool",
+ "image_type": "tool",
+ "image_title": "Google AI Studio",
+ "image_file": "images/tool/2026-12-24.jpg",
+ "post_html": "<b>Google AI Studio: мастерская для моделей Google</b>\n\nЗдесь можно напрямую пробовать Gemini, Nano Banana и Veo, собрать приложение из шаблона и получить ключ API. Сам сайт бесплатный, платить нужно только за API сверх бесплатного уровня.\n\nУчтите: на бесплатном уровне Google может использовать ваши запросы для улучшения продуктов, рабочие документы туда лучше не загружать. России и Беларуси в списке доступных стран нет.\n\nВ карточке: чем студия отличается от Gemini и сколько стоит API.\n\n📌 Карточка в каталоге: listai.pro/proekt/google-ai-studio\n\nlistai.pro · каталог нейросетей",
+ "button_text": "Открыть карточку Google AI Studio",
+ "button_url": "https://listai.pro/proekt/google-ai-studio",
+ "requires_url": "https://listai.pro/proekt/google-ai-studio",
+ "facts": [
+  "Цены с официальных сайтов, 18.12.2026"
+ ]
+}

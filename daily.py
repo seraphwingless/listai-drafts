@@ -45,12 +45,20 @@ def lisbon_now():
         return u.astimezone(datetime.timezone(datetime.timedelta(hours=1 if summer else 0)))
 
 
-SLOTS = {"news": "09:00", "tool": "15:00", "extra": "12:00"}
+SLOTS = {"news": "09:00", "tool": "13:00 MSK", "extra": "12:00"}
 KINDS = ["news", "tool", "extra"]
 
 
 def slot_time(cfg, kind):
     return (cfg.get("slots") or {}).get(kind) or SLOTS[kind]
+
+
+def slot_target(value, now):
+    """Время слота по Лиссабону; с пометкой MSK («13:00 MSK») считается по Москве круглый год."""
+    hh, mm = map(int, value.split()[0].split(":"))
+    if value.upper().endswith("MSK"):
+        now = now.astimezone(datetime.timezone(datetime.timedelta(hours=3)))
+    return now.replace(hour=hh, minute=mm, second=0, microsecond=0)
 
 
 def msk_today():
@@ -143,6 +151,19 @@ def url_ok(url):
         return False
 
 
+def wait_url(url, minutes=30):
+    """Карточка выходит по расписанию WordPress в ту же минуту: подтолкнуть WP-Cron и дождаться её."""
+    end = time.time() + minutes * 60
+    while True:
+        # метка в адресе, чтобы не получить 404 из кэша
+        if url_ok(f"{url}?lxw={int(time.time())}"):
+            return True
+        if time.time() >= end:
+            return False
+        url_ok(f"https://listai.pro/wp-cron.php?doing_wp_cron={time.time():.6f}")
+        time.sleep(15)
+
+
 def held(today, kind=None):
     try:
         with urllib.request.urlopen(RAW + "hold.json", timeout=20, context=CTX) as r:
@@ -199,22 +220,21 @@ def publish(args, today, item, img):
         print("уже опубликовано")
         return
     cfg = load_config()
-    hh, mm = map(int, slot_time(cfg, kind).split(":"))
     now = lisbon_now()
-    target = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+    target = slot_target(slot_time(cfg, kind), now)
     if args.publish_at:
         h2, m2 = map(int, args.publish_at.split(":")); target = now.replace(hour=h2, minute=m2, second=0, microsecond=0)
     wait = (target - now).total_seconds()
     if wait < -4 * 3600:
-        send(args, cfg["dm_chat"], "--text", f"Пост ({kind}) за {today} пропущен: время слота {target:%H:%M} по Лиссабону давно прошло.")
+        send(args, cfg["dm_chat"], "--text", f"Пост ({kind}) за {today} пропущен: время слота {target:%H:%M %Z} давно прошло.")
         return
     if wait > 0:
-        print(f"ждём до {target:%H:%M} по Лиссабону ({int(wait)} с)", flush=True)
+        print(f"ждём до {target:%H:%M %Z} ({int(wait)} с)", flush=True)
         time.sleep(wait)
     if held(today, kind):
         send(args, cfg["dm_chat"], "--text", f"Публикация ({kind}) за {today} отменена (hold.json).")
         return
-    if item.get("requires_url") and not url_ok(item["requires_url"]):
+    if item.get("requires_url") and not wait_url(item["requires_url"]):
         send(args, cfg["dm_chat"], "--text", f"Пост про инструмент за {today} не вышел: карточка {html.escape(item['requires_url'])} не опубликована.")
         return
     channel = args.channel or cfg.get("channel")

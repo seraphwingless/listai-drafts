@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-23",
+ "kind": "tool",
+ "image_type": "tool",
+ "image_title": "Google Antigravity",
+ "image_file": "images/tool/2026-12-23.jpg",
+ "post_html": "<b>Google Antigravity: вы ставите задачу, код пишут агенты</b>\n\nАгент сначала показывает план, а после согласования правит файлы, запускает команды и проверяет сайт в браузере. Несколько агентов могут работать параллельно.\n\nЛичный план бесплатный, квота обновляется раз в неделю. Больше лимитов в Google AI Pro за 19,99 $ в месяц, там же доступны модели Claude. России и Беларуси в официальном списке стран нет.\n\nВ карточке: как проходит работа, модели и тарифы.\n\n📌 Карточка в каталоге: listai.pro/proekt/google-antigravity\n\nlistai.pro · каталог нейросетей",
+ "button_text": "Открыть карточку Google Antigravity",
+ "button_url": "https://listai.pro/proekt/google-antigravity",
+ "requires_url": "https://listai.pro/proekt/google-antigravity",
+ "facts": [
+  "Цены с официальных сайтов, 18.12.2026"
+ ]
+}
