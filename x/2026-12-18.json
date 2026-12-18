@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-18",
+ "news": {
+  "text": "Lyria 4 сначала пишет план песни с таймкодами: темп, инструменты, переходы, текст. Только потом генерирует звук. Треки от 45 секунд до 5 минут, и отдельный кусок можно переписать, не трогая остальное.\n\n#Lyria #нейросети",
+  "url": "https://listai.pro/katalog/",
+  "image": "images/2026-12-18.jpg",
+  "source": "draft.json: Lyria 4 (blog.google, 15.12.2026)"
+ },
+ "tool": {
+  "text": "В Lexica больше 5 миллионов картинок, и у каждой показан промпт, по которому её сделали. Нашёл удачный арт, скопировал запрос и запустил в генераторе.\n\n#Lexica #ИИ",
+  "url": "https://listai.pro/nejroset-lexica-revolyucziya-v-generaczii-izobrazhenij-s-ii",
+  "image": "images/x/2026-12-18-tool.jpg",
+  "source": "статья блога про Lexica"
+ }
+}
