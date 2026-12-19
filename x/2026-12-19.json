@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-19",
+ "news": {
+  "text": "Gemini Helium набрала 55 баллов в Artificial Analysis Intelligence Index, как Claude Opus 5.5 на максимуме. Но задача обходится в $3,80 против $11,99.\n\nНюанс: на низких режимах рассуждений галлюцинаций заметно больше.\n\n#Gemini #ИИ",
+  "url": "https://listai.pro/proekt/gemini",
+  "image": "images/2026-12-19.jpg",
+  "source": "draft.json, The Decoder 18.12.2026"
+ },
+ "tool": {
+  "text": "В тесте трёх сервисов для улучшения фото ни один не вернул щетину с оригинала: нейросеть не достаёт потерянное, а придумывает похожее.\n\nНачинайте с увеличения 2x, на 4x лицо чаще становится пластиковым.\n\n#нейросети #фото",
+  "url": "https://listai.pro/uluchshit-kachestvo-foto-nejrosetyu",
+  "image": "images/x/2026-12-19-tool.jpg",
+  "source": "https://listai.pro/uluchshit-kachestvo-foto-nejrosetyu"
+ }
+}
