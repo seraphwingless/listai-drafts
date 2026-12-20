@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-20",
+ "news": {
+  "text": "Открытая 30-миллиардная модель Meta запускается на одной карте с 24 ГБ памяти. Лицензия Apache 2.0, веса лежат на Hugging Face. Поддержка русского пока не подтверждена.\n\n#Meta #ИИ",
+  "url": "https://listai.pro/katalog/",
+  "image": "images/2026-12-20.jpg",
+  "source": "draft.json: Meta Muse Glimmer 1.5"
+ },
+ "tool": {
+  "text": "Unscreen сам находит объект в видео и убирает фон, ничего выделять вручную не нужно. На выходе ролик с прозрачным фоном, чтобы наложить его на другую картинку.\n\n#Unscreen #видео",
+  "url": "https://listai.pro/proekt/unscreen-com/",
+  "image": "images/x/2026-12-20-tool.jpg",
+  "source": "запасной список: карточка каталога unscreen-com"
+ }
+}
