@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-21",
+ "news": {
+  "text": "GPT-Live-1.2 видит живое видео с камеры и экран телефона прямо во время голосового диалога. Камера включается значком видео, экран через меню «+».\n\nДоступно на iOS и Android в Plus, Pro, Business и Enterprise.\n\n#ChatGPT #нейросети",
+  "url": "https://listai.pro/proekt/chatgpt/",
+  "image": "images/2026-12-21.jpg",
+  "source": "draft.json 2026-12-21"
+ },
+ "tool": {
+  "text": "Бесплатный план ElevenLabs даёт 10 000 кредитов в месяц, это около 10 минут озвучки. Коммерческая лицензия появляется только на платных тарифах.\n\nРусский поддерживается, но проверьте звучание на своём тексте.\n\n#ElevenLabs #нейросети",
+  "url": "https://listai.pro/proekt/elevenlabs",
+  "image": "images/x/2026-12-21-tool.jpg",
+  "source": "карточка каталога elevenlabs"
+ }
+}
