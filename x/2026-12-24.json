@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-24",
+ "news": {
+  "text": "Новые Opus 5.6 и Sonnet 5.6 стоят как прошлые версии: $4/$20 и $2/$10 за млн токенов. Бесплатным пользователям Claude достанется Sonnet 5.6, до 3 января на платных двойные лимиты.\n\n#Claude #нейросети",
+  "url": "https://listai.pro/proekt/claude",
+  "image": "images/2026-12-24.jpg",
+  "source": "draft.json: Claude Opus 5.6 и Sonnet 5.6"
+ },
+ "tool": {
+  "text": "Google AI Studio бесплатна сама по себе, платить нужно только за API сверх бесплатного уровня. Но на бесплатном уровне Google может использовать ваши запросы для улучшения продуктов.\n\n#GoogleAIStudio #Gemini",
+  "url": "https://listai.pro/proekt/google-ai-studio",
+  "image": "images/tool/2026-12-24.jpg",
+  "source": "queue/2026-12-24.json"
+ }
+}
