@@ -1,0 +1,14 @@
+{
+ "date": "2027-01-12",
+ "kind": "tool",
+ "image_type": "tool",
+ "image_title": "Stable Diffusion",
+ "image_file": "images/tool/2027-01-12.jpg",
+ "post_html": "<b>Stable Diffusion: картинки бесплатно и без лимитов</b>\n\nОткрытую модель от Stability AI скачивают и запускают на своём компьютере через ComfyUI, DiffusionBee или Draw Things. Никаких подписок и чужой цензуры, а картинки можно использовать в работе при доходе до 1 млн $ в год.\n\nПодвох в железе: для SD 3.5 Medium нужно около 10 ГБ видеопамяти. Русские промпты модель понимает плохо, пишите по-английски.\n\nВ карточке: какую версию выбрать и чем запускать.\n\n📌 Карточка в каталоге: listai.pro/proekt/stable-diffusion\n\nlistai.pro · каталог нейросетей",
+ "button_text": "Открыть карточку Stable Diffusion",
+ "button_url": "https://listai.pro/proekt/stable-diffusion",
+ "requires_url": "https://listai.pro/proekt/stable-diffusion",
+ "facts": [
+  "Цены с официальных сайтов, 25.12.2026"
+ ]
+}
