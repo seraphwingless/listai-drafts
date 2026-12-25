@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-25",
+ "news": {
+  "text": "Расшифровка речи у Mistral стоит $0,0035 за минуту: час записи обойдётся примерно в 21 цент. Модель знает 54 языка и разделяет дикторов. Про русский в источниках ничего нет, проверьте на своих записях.\n\n#Mistral #нейросети",
+  "url": "https://listai.pro/proekt/mistral-le-chat",
+  "image": "images/2026-12-25.jpg",
+  "source": "draft.json: Voxtral 3.1 (Mistral, 21.12.2026)"
+ },
+ "tool": {
+  "text": "Один портрет прогнали через пять нейросетей. Лицо точнее всех сохранил ChatGPT, а ГигаЧат справился бесплатно и без VPN: лицо узнаётся, надпись на открытке без ошибок.\n\n#ГигаЧат #нейросети",
+  "url": "https://listai.pro/novogodnee-foto-nejrosetyu",
+  "image": "images/x/2026-12-25-tool.jpg",
+  "source": "статья блога listai.pro/novogodnee-foto-nejrosetyu (24.12.2026)"
+ }
+}
