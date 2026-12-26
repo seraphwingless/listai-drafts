@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-26",
+ "news": {
+  "text": "Модель на 754 млрд параметров теперь можно скачать: Z.ai выложила веса GLM-5.4 на Hugging Face. Но весит она сотни гигабайт, так что для домашнего компьютера это не вариант.\n\n#GLM #нейросети",
+  "url": "https://listai.pro/katalog/",
+  "image": "images/2026-12-26.jpg",
+  "source": "draft.json: GLM-5.4"
+ },
+ "tool": {
+  "text": "Бесплатно Astra не открыть: нужен ChatGPT Plus за 20 $ в месяц. Зато на Plus сообщений к ней стало примерно втрое больше, ориентир от 18 до 150 за 5 часов.\n\n#ChatGPT #ИИ",
+  "url": "https://listai.pro/gpt-6-3-astra",
+  "image": "images/x/2026-12-26-tool.jpg",
+  "source": "https://listai.pro/gpt-6-3-astra"
+ }
+}
