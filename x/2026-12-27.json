@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-27",
+ "news": {
+  "text": "Tencent открыла веса Hy4.1 Flash: 220 млрд параметров, но на каждый токен работает около 12 млрд. Контекст до 1 млн токенов, на входе текст и картинки.\n\n#Tencent #нейросети",
+  "url": "https://listai.pro/katalog/",
+  "image": "images/2026-12-27.jpg",
+  "source": "draft.json: Hy4.1 Flash"
+ },
+ "tool": {
+  "text": "Claude Code не просто дописывает строку, а берёт задачу целиком: правит несколько файлов, гоняет тесты. Бесплатного доступа нет, нужен платный тариф Claude или API.\n\n#ClaudeCode #ИИ",
+  "url": "https://listai.pro/proekt/claude-code",
+  "image": "images/x/2026-12-27-tool.jpg",
+  "source": "https://listai.pro/proekt/claude-code"
+ }
+}
