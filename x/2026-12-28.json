@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-28",
+ "news": {
+  "text": "Cursor с августа принадлежит SpaceX, и подписка у него теперь общая с Grok. Агент по умолчанию работает на моделях Grok, а Claude подключается отдельно и оплачивается сверх тарифа. Платные планы от 8 $ в месяц.\n\n#Cursor #ИИ",
+  "url": "https://listai.pro/proekt/cursor",
+  "image": "images/x/2026-12-28-news.jpg",
+  "source": "карточка каталога listai.pro/proekt/cursor"
+ },
+ "tool": {
+  "text": "В Hugging Face больше 3 миллионов моделей, и многие открываются прямо в браузере. В разделе Spaces можно убрать фон, озвучить текст или распознать речь. Бесплатно, PRO стоит 9 $ в месяц.\n\n#HuggingFace #нейросети",
+  "url": "https://listai.pro/proekt/hugging-face",
+  "image": "images/tool/2026-12-28.jpg",
+  "source": "queue/2026-12-28.json"
+ }
+}
