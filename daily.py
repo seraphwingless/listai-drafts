@@ -222,6 +222,8 @@ def publish(args, today, item, img):
     cfg = load_config()
     now = lisbon_now()
     target = slot_target(slot_time(cfg, kind), now)
+    if item.get("publish_at"):  # своё время у разового поста, HH:MM по Лиссабону или "HH:MM MSK"
+        target = slot_target(item["publish_at"], now)
     if args.publish_at:
         h2, m2 = map(int, args.publish_at.split(":")); target = now.replace(hour=h2, minute=m2, second=0, microsecond=0)
     wait = (target - now).total_seconds()
