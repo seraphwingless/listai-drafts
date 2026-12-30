@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-30",
+ "news": {
+  "text": "В Codex Cloud появился живой превью iPhone-приложений в браузере, без Xcode. Это имитация на части SwiftUI, на телефон не ставится.\n\nИдею проверить без Mac можно, релиз собирать всё равно в Xcode.\n\n#Codex #ИИ",
+  "url": "https://listai.pro/proekt/openai-codex",
+  "image": "images/2026-12-30.jpg",
+  "source": "draft.json: Codex Cloud, 28.12.2026"
+ },
+ "tool": {
+  "text": "PixVerse оживляет фото и даёт 60 кредитов на старте, потом по 30 в день. Они не копятся.\n\nБез водяного знака и в 720p видео идёт с тарифа за 10 $ в месяц, так что про запас платить смысла нет.\n\n#PixVerse #видео",
+  "url": "https://listai.pro/proekt/pixverse",
+  "image": "images/tool/2026-12-30.jpg",
+  "source": "queue/2026-12-30.json"
+ }
+}
