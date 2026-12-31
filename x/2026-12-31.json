@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-31",
+ "news": {
+  "text": "Qwen-Image-3.5 держит детали даже после 100 правок подряд, по заявлению Alibaba. Принимает до 10 референсов и отдаёт PNG с прозрачным фоном.\n\nКартинка 1K около $0,012, веса закрыты, локально не запустить.\n\n#Qwen #нейросети",
+  "url": "https://listai.pro/katalog/",
+  "image": "images/2026-12-31.jpg",
+  "source": "draft.json: Qwen-Image-3.5, 30.12.2026"
+ },
+ "tool": {
+  "text": "Проверили 13 нейросетей в чистом браузере: без входа работают только 6. DeepSeek, Grok, Qwen, Mistral и Copilot просят аккаунт с первого сообщения.\n\nИз России без VPN надёжен ГигаЧат.\n\n#ГигаЧат #нейросети",
+  "url": "https://listai.pro/nejroset-bez-registracii",
+  "image": "images/x/2026-12-31-tool.jpg",
+  "source": "post-sitemap: nejroset-bez-registracii"
+ }
+}
