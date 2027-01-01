@@ -1,0 +1,15 @@
+{
+ "date": "2027-01-01",
+ "news": {
+  "text": "Freepik с апреля 2026 года называется Magnific. Компания и аккаунт те же, старый адрес ведёт на новый сайт, а прежние логин и пароль работают.\n\n#Freepik #нейросети",
+  "url": "https://listai.pro/proekt/freepik",
+  "image": "images/x/2027-01-01-news.jpg",
+  "source": "katalog-sitemap: proekt/freepik (draft.json skip, hold news)"
+ },
+ "tool": {
+  "text": "Делаете фото товара для маркетплейса нейросетью? Проверьте контур: ручки и прозрачные детали вырезаются неровно. Если ИИ поменял цвет или надпись, такой снимок публиковать нельзя.\n\n#Photoroom #нейросети",
+  "url": "https://listai.pro/proekt/photoroom",
+  "image": "images/x/2027-01-01-tool.jpg",
+  "source": "katalog-sitemap: proekt/photoroom"
+ }
+}
