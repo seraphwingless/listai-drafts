@@ -1,0 +1,15 @@
+{
+ "date": "2027-01-02",
+ "news": {
+  "text": "Grok 5 в бете: $2 за млн входных токенов, а это вдвое ниже обычной цены. По индексу Artificial Analysis у модели 60 баллов против 65 у Opus 5.6, но задача обходится на 52-89% дешевле, чем у Grok 4.7.\n\n#Grok #нейросети",
+  "url": "https://listai.pro/proekt/grok",
+  "image": "images/2027-01-02.jpg",
+  "source": "draft.json: Grok 5 в бете (The Decoder, 01.01.2027)"
+ },
+ "tool": {
+  "text": "Многие генераторы путают буквы на картинках. Ideogram делает читаемые надписи, так что афишу, обложку или эскиз логотипа можно собрать без ручной правки. С кириллицей бывают ошибки, результат лучше проверять.\n\n#Ideogram #нейросети",
+  "url": "https://listai.pro/proekt/ideogram",
+  "image": "images/x/2027-01-02-tool.jpg",
+  "source": "карточка каталога https://listai.pro/proekt/ideogram"
+ }
+}
